@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Wiener Zeitung – Official Notices (Austria)</title>
+    <link>https://www.wienerzeitung.at</link>
+    <description>
+      Official notices and legal announcements published in the Wiener Zeitung (Austria).
+    </description>
+    <language>de-AT</language>
+    <generator>GitHub Pages</generator>
+  </channel>
+</rss>
